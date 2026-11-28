@@ -1,3 +1,45 @@
+
+🚀 EPAM Interview Experience | Java Developer  
+  
+Recently, a candidate shared their technical interview experience with EPAM Systems for a Java Developer role. The interview covered coding, Core Java, Java 8 Streams, OOP concepts, and Spring Boot.  
+  
+Sharing the questions to help fellow Java developers prepare for similar opportunities.  
+  
+👨‍💻 1. Coding Questions  
+  
+1. Given an integer array and a number K, calculate the sum of the current element and the previous K-1 elements.  
+2. Given a list of products, filter out-of-stock products, sort by price, preserve the original order for equal prices, apply a limit, and return only product names using Java 8 Streams.  
+  
+☕ 2. Core Java & Java 8  
+  
+3. How does HashMap locate a non-null key during lookup?  
+4. What does the equals() and hashCode() contract require?  
+5. Which interface declaration qualifies as a Functional Interface?  
+6. How can encapsulation prevent direct field modifications while allowing validated updates?  
+  
+🌱 3. Spring Boot  
+  
+7. What is the main purpose of Spring Boot auto-configuration?  
+  
+💡 Key Takeaways  
+  
+The interview focused on a combination of:  
+  
+* Java fundamentals and Collections  
+* Java 8 Streams and Functional Interfaces  
+* HashMap internals  
+* OOP concepts and encapsulation  
+* Spring Boot auto-configuration  
+* Practical coding and problem-solving  
+  
+Preparation Tip: Don’t focus only on memorizing definitions. Understand how Java concepts work internally, practice coding problems, and be comfortable explaining your approach with real-world examples.  
+  
+📢 Have you recently appeared for an EPAM interview?
+
+
+
+----
+
 🚀 EPAM Java Backend Developer Interview Experience | 5+ Years of Experience  
   
 Preparing for a Senior Java Backend Developer interview? Here are some important topics and coding problems to include in your preparation! 📌  
