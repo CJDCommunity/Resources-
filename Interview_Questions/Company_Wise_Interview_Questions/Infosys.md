@@ -1,3 +1,40 @@
+🚀 Interview Experience – Infosys | Java + Spring Boot | 2+ Years of Experience  
+  
+Sharing a recent interview experience for candidates preparing for Java Backend Developer roles at Infosys.  
+  
+The interview process consisted of 2 Technical Rounds.  
+  
+🔹 Round 1 – Technical Interview  
+Explain the basic OOPs concepts in Java.  
+Difference between Inheritance and Abstraction.  
+Difference between == and equals() in Java.  
+What is the String Constant Pool? When we create a String object using the new keyword, where is it stored?  
+Explain the Singleton Design Pattern with a code example.  
+What are the key features introduced in Java 8?  
+What is the filter() method in Java Streams? Explain with an example.  
+Difference between HTTP PUT and PATCH methods.  
+  
+🔹 Round 2 – Technical Interview  
+Explain @RequestBody and @ResponseBody in Spring Boot controllers.  
+What are the different Bean Scopes in Spring?  
+Difference between Fail-Fast and Fail-Safe iterators. What is ConcurrentModificationException?  
+How do you handle exceptions in Spring Boot applications?  
+How do microservices communicate with each other? Explain Synchronous vs Asynchronous communication.  
+What happens when multiple beans with the same name or type are present in Spring? Explain @Primary vs @Qualifier.  
+Discuss your work experience, current project, responsibilities, and project architecture.  
+  
+🎯 Preparation Tips  
+Focus on Core Java fundamentals and Java 8 features.  
+Practice coding examples for Streams and Design Patterns.  
+Understand Spring Boot annotations and dependency injection.  
+Be prepared to explain your project architecture and real-time scenarios.  
+💡 A piece of advice: Don't just prepare definitions. Understand concepts with practical examples and real-world use cases.  
+📢 To all Java developers: Keep learning, keep preparing, and keep sharing interview experiences. Your experience can help someone crack their next opportunity!
+
+
+
+---
+
 🚀 Infosys Java Backend Developer Interview Experience | 4+ YOE | Technical Round 1  
   
 Preparing for a Java Backend Developer interview at Infosys?  

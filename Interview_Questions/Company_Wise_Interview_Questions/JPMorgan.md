@@ -1,3 +1,66 @@
+🚀 JPMorganChase | Java Developer Interview Preparation | Code Review + DSA  
+  
+JPMorganChase reportedly offers software engineering compensation in the range of 18–24 LPA in India.  
+  
+One interesting part of its interview process is a Java Pull Request (PR) review round, where candidates are expected to identify bugs, explain the problems, and then solve coding challenges.  
+  
+Let’s look at a practice PR and the questions reported from this round.  
+  
+💻 Part 1: Java Code Review  
+  
+Review the following method:  
+  
+```
+public void transfer(Account from, Account to, double amount) {  
+if (from.getBalance() > amount) {  
+from.setBalance(from.getBalance() - amount);  
+to.setBalance(to.getBalance() + amount);  
+}  
+}
+```  
+  
+🔍 What should the review catch?  
+  
+1️⃣ Negative Amount:  
+Transferring -50 from an account with 100 balance could increase the sender’s balance to 150 and reduce the receiver’s balance to -50.  
+  
+2️⃣ Race Condition:  
+Two concurrent transfers of 60 from an account with 100 could both pass the balance check, resulting in an invalid balance.  
+  
+3️⃣ Lack of Atomicity:  
+If the destination account is null, the sender may be debited before a NullPointerException occurs.  
+  
+4️⃣ Floating-Point Precision:  
+Using double for monetary calculations can introduce precision errors.  
+  
+5️⃣ Boundary Condition:  
+Using > instead of >= prevents a customer with exactly 100 from transferring the full 100.  
+  
+The classic lesson: A code review should catch correctness, concurrency, transaction-safety, and precision issues—not just syntax errors.  
+  
+💻 Part 2: Coding Questions  
+  
+Candidates also reported these coding challenges:  
+  
+1. Write a generic Circuit Breaker in Java around an external service call.  
+2. Solve a problem using a loop, then rewrite it using Java Streams. What are the limitations or pitfalls of Streams?  
+3. Find the length of the longest substring without repeating characters in one pass.  
+4. Given the arrival and departure times of trains, find the minimum number of platforms required at the station.  
+  
+🎯 Key Topics to Prepare  
+  
+* Java fundamentals and code quality  
+* Multithreading and concurrency  
+* Race conditions and thread safety  
+* Java 8 Streams  
+* Exception handling  
+* Circuit Breaker pattern  
+* DSA: Sliding Window  
+* Sorting and interval-based problems  
+* Code review and debugging
+
+
+----
 🏦 JPMorgan System Design Interview: Questions Candidates Commonly Report  
 Preparing for a Software Engineer interview at [JPMorganChase](https://www.linkedin.com/company/jpmorganchase/)?  
 Based on system-design topics and questions commonly shared by candidates, the discussion can cover a mix of HLD, LLD, Java concurrency, scalability, reliability, and data consistency.  

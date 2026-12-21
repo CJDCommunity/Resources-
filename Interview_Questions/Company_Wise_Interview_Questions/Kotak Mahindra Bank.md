@@ -1,4 +1,130 @@
 
+🚀 Kotak Mahindra Bank | SDE-2 Backend (Java) | Interview Experience  
+  
+Compensation Band: 25–30 LPA  
+Experience: Under 4 years  
+Interview Process: 3 Technical Rounds + HR  
+  
+Here’s a detailed breakdown of the interview process and the questions discussed across the rounds.  
+  
+🔹 Round 1: Bar Raiser (90 Minutes)  
+  
+1. DSA (40 Minutes)  
+A traveller can buy 1-day, 7-day, or 30-day passes, each priced differently. Given an array of days on which travel happens, find the minimum total cost that covers all travel days.  
+  
+2. Kafka (20 Minutes)  
+  
+* Explain Kafka producers, consumers, partitions, and offsets.  
+* How does a consumer group handle offsets?  
+* What happens during a consumer group rebalance?  
+  
+3. Low-Level Design (30 Minutes)  
+  
+* Which class should own which responsibility?  
+* How can a design evolve without breaking existing code that depends on it?  
+  
+🔹 Round 2: DSA + Project Discussion  
+  
+Coding Questions:  
+  
+1. Count the nested objects in a JSON string. For { { } }, the expected answer is 2.  
+2. Given (n) up to (10^9), calculate (2^n), then repeatedly add its digits until a single digit remains. Brute force is not feasible for large values of (n).  
+  
+Project Discussion:  
+  
+* Deep dive into your current project.  
+* Explain the reasoning behind the design.  
+* What challenges or failures did you encounter?  
+* What would you change in the implementation today?  
+  
+🔹 Round 3: LLD in an IDE  
+  
+Problem Statement: Build a Music Player supporting:  
+  
+* Play  
+* Next  
+* Previous  
+* Repeat One  
+* Repeat Playlist  
+  
+The expectation was to write working code, not just draw diagrams.  
+  
+Follow-up Discussion:  
+The implementation had accumulated too many if-else branches. The interviewer asked for a refactoring using a design pattern.  
+  
+The candidate proposed the Strategy Pattern, but the interviewer was expecting the State Pattern.  
+  
+🔹 HR Round  
+  
+* All three technical rounds were cleared.  
+* However, because the candidate had under 4 years of experience, the offer was revised down to SDE-1.  
+  
+Final Outcome: Declined.  
+  
+💡 Key Takeaways  
+  
+This interview focused on more than just Core Java. It tested:  
+  
+* DSA and problem-solving  
+* Apache Kafka internals  
+* Low-Level Design and design patterns  
+* JSON parsing and problem-solving  
+* Project architecture and design decisions  
+* Writing working code in an IDE  
+  
+For developers targeting SDE-2 backend roles, strong fundamentals are important, but the ability to translate concepts into practical solutions matters just as much.
+
+----
+
+🚀 Kotak Mahindra Bank | SDE-2 Java Backend Interview Experience | 25–30 LPA  
+  
+An interesting interview experience shared by a candidate with less than 4 years of experience.  
+  
+💼 Interview Details  
+  
+* Role: SDE-2 – Backend (Java)  
+* CTC Band: 25–30 LPA  
+* Process: 3 Technical Rounds + HR  
+  
+🔹 Round 1: Bar Raiser (90 Minutes)  
+  
+1. DSA: Minimum Cost for Tickets (Dynamic Programming).  
+2. Kafka: Producers, Consumers, Partitions, Offsets and Consumer Rebalancing.  
+3. LLD: Class responsibilities, extensibility and backward compatibility.  
+  
+🔹 Round 2: DSA + Project Deep Dive  
+  
+4. Count nested objects in a JSON string.  
+5. Calculate (2^n) for n up to (10^9), then repeatedly sum digits until a single digit remains.  
+6. Deep dive into project architecture, design decisions and challenges.  
+  
+🔹 Round 3: LLD in IDE  
+  
+7. Build a Music Player supporting Play, Next, Previous, Repeat One and Repeat Playlist.  
+8. Refactor multiple if-else conditions using an appropriate design pattern.  
+  
+Interesting follow-up: The candidate suggested Strategy Pattern, but the interviewer expected State Pattern.  
+  
+🔹 HR & Final Outcome  
+  
+All three technical rounds were cleared. However, due to experience being under 4 years, the offer was revised from SDE-2 to SDE-1.  
+  
+Final Outcome: Offer Declined.  
+  
+🎯 Key Takeaways  
+  
+9. Clarify role level and compensation expectations early.  
+10. Practise implementing LLD in an IDE, not just drawing diagrams.  
+11. Understand when and why to use different design patterns.  
+  
+💬 Would you accept an SDE-1 offer after clearing all SDE-2 technical rounds?  
+  
+Share your thoughts!
+
+
+---
+
+
 🚀 Kotak Mahindra Bank | L3 Java Backend Developer Interview Questions  
   
 Preparing for an L3 Java Backend Developer interview?  

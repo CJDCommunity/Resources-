@@ -334,3 +334,55 @@ Interview Accenture Interview-AI
 - Scalability
 - Architecture discussions
 
+
+
+---
+🚀 Accenture Interview Experience (Java Backend Developer / Custom Software Engineering | 5–10 Years Experience)  
+  
+📌 Technical Interview Questions  
+AWS  
+1. Which AWS services are you currently using in your project?  
+2. What is Amazon S3?  
+3. What are the use cases of S3?  
+4. How do you store application data in AWS?  
+5. Which AWS database services have you worked with?  
+6. Difference between Amazon RDS and DynamoDB.  
+7. How does your Spring Boot application connect to the database hosted on AWS?  
+Microservices  
+8. Suppose the port of a microservice changes. How will another service identify and send requests to the correct instance?  
+9. Why do we use Service Discovery?  
+10. What is the role of API Gateway in service routing?  
+11. Why should services communicate using service names instead of IP addresses?  
+Distributed Transactions  
+12. What is the Saga Pattern?  
+13. Why do we use Saga Pattern instead of a distributed database transaction?  
+14. Explain Choreography Saga with an example.  
+15. What are Compensation Transactions?  
+16. How does Saga maintain data consistency across multiple microservices?  
+Security  
+17. How do you secure your microservices?  
+18. Explain JWT authentication flow.  
+19. How do services authenticate with each other?  
+20. How does a frontend application communicate with backend services in a microservices architecture?  
+21. Why do we use API Gateway instead of directly calling microservices?  
+22. How do you aggregate responses from multiple services?  
+High Traffic & Scalability  
+23. Suppose one service suddenly receives very high traffic. How will you handle it?  
+24. What is Load Balancing?  
+25. How does Auto Scaling work?  
+26. How would caching help in reducing database load?  
+Fault Tolerance  
+27. What are Cascading Failures?  
+28. How do you prevent cascading failures in a microservices architecture?  
+29. Which fault tolerance library have you used in Spring Boot?  
+30. Explain HashMap internal working.  
+31. What happens when two keys have the same hashCode?  
+32. What is the time complexity before and after Java 8 collision handling?  
+Coding Question  
+33. Given a list of city names, return the city that contains the highest number of repeated characters.  
+Example:  
+Input:  
+`["Delhi", "Mumbai", "Chennai", "Pune", "Bangalore"]  `
+  
+Output:  
+Bangalore

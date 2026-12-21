@@ -46,3 +46,38 @@ Given a list of fruits, find the occurrence count of each fruit.
 ⸻  
   
 💡 Interview takeaway: Preparing definitions alone isn’t enough. Be ready to explain internal workings, discuss real project implementations, solve coding problems, and troubleshoot production scenarios.
+
+
+---
+
+🚀 TCS Interview Experience (Java Backend Developer | 4–8 Years Experience)  
+Recently attended the technical interview for a Java Backend Developer role at TCS. Sharing the questions discussed during the interview. Hope this helps fellow Java Backend developers preparing for similar opportunities.  
+📌 Technical Interview Questions  
+  
+1. Explain HashMap internal working.  
+2. How does hashing work internally?  
+3. How are collisions handled?  
+4. What happens during HashMap resizing (Rehashing)?  
+5. What is the default initial capacity and load factor?  
+6. What are Custom Exceptions in Java?  
+7. How do you handle exceptions in Spring Boot applications?  
+8. Predict the output of a Java code snippet involving Collections and  
+Exception Handling.  
+9. Explain the output and identify the issue in the code.  
+10. What happens if a collection is modified while iterating?  
+11. How does ConcurrentModificationException occur?  
+12. Write a coding example demonstrating both Fail-Fast and Fail-Safe behavior.  
+13. Explain all five SOLID principles.  
+14. Which SOLID principles have you implemented in your project?  
+15. Explain ACID Properties with a banking transaction example.  
+16. How does rollback work?  
+17. What are the different states of Circuit Breaker?  
+18. Which library have you used for Circuit Breaker implementation?  
+Docker & CI/CD  
+19. Explain your CI/CD pipeline.  
+20. What are the stages in your deployment pipeline?  
+21. Which deployment strategy do you follow in your project?  
+22. Explain Blue-Green Deployment.  
+23. Why are Offsets important?  
+24. How do you avoid duplicate message processing?  
+25. What happens if a consumer crashes before committing the offset?

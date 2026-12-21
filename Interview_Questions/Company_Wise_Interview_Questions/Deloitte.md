@@ -1,3 +1,79 @@
+**My Deloitte interview experience (Sr. Software Engineer, Java Backend)** 💚  
+A few people asked me how I cracked Deloitte USI, so here's every round, every topic, exactly as it happened. 👇  
+**🔹 Round 1: Core Java + Coding (Technical)**  
+✅ **HashMap internals:** hashing, buckets, collisions, treeification, resizing  
+✅ **String manipulation** coding questions  
+✅ **Coding:** find the non-repeating elements in an array and sort them **without using streams**  
+✅ **Garbage collection:** types of GC (Serial, Parallel, G1, ZGC) and when to use which  
+✅ **Deadlock:** how it happens and how to prevent it  
+✅ **Future** in multithreading: how to get results from async tasks  
+✅ **try-with-resources:** how it works and why it's better than finally  
+✅ **SQL:** list employees who are from India and have the same age  
+💡 Tip: They wanted the logic, not just the answer. Explain your approach before you code.  
+**🔹 Round 2: Advanced Java + Spring (Technical)**  
+✅ **SOLID principles** with real use cases from my project  
+✅ **Output-based questions** on synchronization  
+✅ **ExecutorService** and the methods used in asynchronous programming  
+✅ **@Transactional** internal working (proxies, propagation, rollback)  
+✅ **How to configure multiple databases** in Spring Boot  
+💡 Tip: "Explain it with a project example" was asked for almost every answer. Prepare real stories.  
+**🔹 Round 3: Techno-Managerial (System Design + Production)**  
+✅ What happens if there's a **sudden spike in traffic** on an API?  
+✅ How does a **load balancer** distribute traffic?  
+✅ What is **TTL**?  
+✅ How do you **apply caching**, and what do you need to take care of? (invalidation, stale data, eviction)  
+✅ **Circuit breaker:** real use case  
+✅ How do you **find memory usage in production** and fix it? (heap dumps, GC logs, profiling, leak analysis)  
+💡 Tip: This round tests how you think in real production situations, not textbook definitions.  
+**What I learned:**  
+→ Core Java depth matters more than the number of frameworks you know  
+→ Multithreading and Spring internals came up in every technical round  
+→ Production experience (scaling, caching, memory issues) is what sets senior candidates apart
+
+
+---
+
+🎯 Deloitte SDE2 (Java) Interview Experience | Technical Rounds & Preparation Questions  
+  
+Preparing for an SDE2 Java Developer role at Deloitte? Here are some commonly discussed interview questions covering DSA, Core Java, Spring Boot, SQL, and system design.  
+  
+Round 1 – Online Assessment  
+  
+* Find the first non-repeating character in a string.  
+* Detect a cycle in a linked list.  
+* MCQs on OOP, exception handling, DBMS normalization, and aptitude.  
+  
+Round 2 – Core Java & DSA  
+  
+* Difference between == and equals().  
+* Why should equals() and hashCode() be overridden together?  
+* How does HashMap work internally? What’s new in Java 8?  
+* HashMap vs LinkedHashMap vs TreeMap.  
+* Explain the four pillars of OOP with real-world examples.  
+* Interface vs Abstract Class.  
+* Method Overloading vs Method Overriding.  
+* Two Sum problem.  
+* What is the Diamond Problem in Java?  
+  
+Round 3 – Spring Boot, SQL & Design  
+  
+* What is Dependency Injection? Why prefer constructor injection?  
+* Default Spring Bean scopes.  
+* @Component vs @Service vs @Repository vs @Controller.  
+* What is the N+1 query problem in Hibernate?  
+* @Transactional: REQUIRED vs REQUIRES_NEW.  
+* What is idempotency in REST APIs?  
+* Design a rate limiter for an API.  
+* synchronized vs ReentrantLock.  
+  
+Round 4 – Managerial / HR  
+  
+* Walk me through a challenging bug you fixed.  
+* Why Deloitte?  
+* Tell me about a technical disagreement with a teammate.  
+* What questions do you have for the interviewer?
+---
+
 🚀 Deloitte USI Java Full-Stack Interview Experience | Round 2 | 4+ YOE  
   
 Think Java interviews are only about Core Java and Spring Boot? Think again! 👀  
