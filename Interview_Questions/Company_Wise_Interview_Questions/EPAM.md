@@ -1,4 +1,77 @@
 
+🚀 EPAM Interview Experience | Java Developer | 3–6 Years Experience  
+  
+Recently shared EPAM interview experience covering Core Java, Multithreading, Spring Boot, Databases, System Design, Distributed Systems, and DSA.  
+  
+Here are the questions discussed during the interview.  
+  
+1️⃣ Core Java & Multithreading  
+  
+1. How do method references work? Are they exclusive to the Stream API?  
+2. What is volatile? When should we avoid using it?  
+3. Difference between Thread.start() and  Thread.run
+4. Can we directly invoke run()?  
+5. Implement the Producer-Consumer problem using multithreading.  
+  
+2️⃣ Spring Boot & Testing  
+  
+6. Explain the Spring Bean Lifecycle.  
+7. What happens when multiple beans have the same name?  
+8. @Mock vs @InjectMocks.  
+9. JPA vs Spring Data JPA.  
+10. Explain propagation types and isolation levels in @Transactional.  
+  
+3️⃣ REST API & Caching  
+  
+11. Explain API versioning techniques. How would you implement API versioning in Spring Boot?  
+12. Explain caching techniques and different levels of caching.  
+13. Local caching vs Distributed caching.  
+  
+4️⃣ Database & SQL  
+  
+14. How do indexes affect read and write performance?  
+15. Explain different types of database indexes.  
+16. Database partitioning vs sharding.  
+  
+5️⃣ System Design & Distributed Systems  
+  
+17. Explain the CAP theorem with practical examples.  
+18. How do you configure Kafka consumers to maintain message ordering?  
+19. How do Kafka partitions and consumer groups affect message ordering?  
+  
+6️⃣ DSA – Without IDE  
+  
+Problem: Sum of Minimum and Maximum Elements of All Subarrays of Size K  
+  
+Given an integer array and K, consider every contiguous subarray of size K. Find its minimum and maximum, add them, and return the sum across all windows.  
+  
+Input:  
+`arr = [4, 3, -1, 7, 0, 3, -3, 2]  `
+  
+K = 4  
+  
+Output: 22  
+  
+Expected Optimization: Sliding Window + Monotonic Deque.  
+  
+Time Complexity: O(N)  
+Auxiliary Space: O(K)  
+  
+🎯 Preparation Tips  
+  
+* Core Java, Java 8 and Collections.  
+* Multithreading and Concurrency.  
+* Spring Boot Internals and Transactions.  
+* JPA, Hibernate and SQL Optimization.  
+* System Design and Distributed Systems.  
+* Kafka Architecture and Message Ordering.  
+* DSA: Sliding Window, Stack, Queue and Deque.  
+  
+Key Takeaway: This interview tested much more than Java fundamentals. Be prepared to explain implementation details, architectural decisions, scalability, concurrency, and real-world trade-offs.
+
+
+----
+
 🚀 EPAM Interview Experience | Java Developer  
   
 Recently, a candidate shared their technical interview experience with EPAM Systems for a Java Developer role. The interview covered coding, Core Java, Java 8 Streams, OOP concepts, and Spring Boot.  

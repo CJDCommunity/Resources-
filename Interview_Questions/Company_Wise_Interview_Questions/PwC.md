@@ -1,3 +1,39 @@
+🔥 PwC Interview Experience | Java Backend Developer | 6+ Years  
+  
+4 rounds covering Core Java, Spring Boot, Microservices, System Design and AWS. Here’s what was asked:  
+  
+🔹 Round 1 – Technical  
+  
+* Java 8, 17 & 21 features, Stream API coding.  
+* JVM memory, GC and ConcurrentHashMap.  
+* Spring Boot internals and Bean lifecycle.  
+* ExecutorService, CompletableFuture and multithreading.  
+* @Transactional internals and Microservices design patterns.  
+  
+🔹 Round 2 – Advanced Technical  
+  
+* HashMap internals, collisions, equals() vs hashCode().  
+* JWT authentication and OAuth2 vs JWT.  
+* Spring self-invocation and proxy mechanism.  
+* Kafka vs RabbitMQ, partitions and DLQ.  
+* Microservices failure handling and Hibernate caching.  
+  
+🔹 Round 3 – System Design  
+  
+* Design an Amazon-like Order Management System.  
+* HLD, LLD, database design, REST APIs and scalability.  
+* AWS EC2, S3, RDS, EKS and Docker deployment.  
+  
+🔹 Round 4 – Managerial  
+  
+* Project deep dive and responsibilities.  
+* Production debugging scenarios.  
+* Handling real-world application failures.  
+  
+📌 Key preparation areas: Java, Spring Boot, Kafka, Hibernate, Microservices, System Design, AWS and production troubleshooting.  
+  
+💬 Which topic would you like to prepare first?
+
 
 
 🚀 PwC Java Backend Interview Experience | Java | Spring Boot | Kafka | Concurrency  
